@@ -110,7 +110,7 @@ test("packed shim creates byte-identical default and first-person projects to it
                 {
                     name: "create-shallot-packed-check",
                     private: true,
-                    packageManager: "bun@1.4.3",
+                    packageManager: "bun@1.5.0",
                     overrides: { "@dylanebert/shallot": `file:${engineArtifact}` },
                     dependencies: {
                         "@dylanebert/shallot": `file:${engineArtifact}`,
